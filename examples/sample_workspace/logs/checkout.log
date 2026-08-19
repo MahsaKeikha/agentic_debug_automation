@@ -1,0 +1,9 @@
+2026-08-18T14:12:01Z INFO checkout start order=o1
+2026-08-18T14:12:03Z ERROR TimeoutError contacting payments-svc order=o1
+2026-08-18T14:12:03Z ERROR HTTP 500 checkout failed order=o1
+2026-08-18T14:12:10Z INFO checkout start order=o2
+2026-08-18T14:12:11Z INFO checkout ok order=o2
+2026-08-18T14:15:44Z ERROR TimeoutError contacting payments-svc order=o9
+2026-08-18T14:15:44Z ERROR HTTP 500 checkout failed order=o9
+2026-08-18T14:20:02Z ERROR TimeoutError contacting payments-svc order=o15
+2026-08-18T14:20:02Z ERROR HTTP 500 checkout failed order=o15
